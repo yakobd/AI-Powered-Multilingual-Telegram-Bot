@@ -1,0 +1,18 @@
+{
+  "name": "ai-powered-telegram-bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "An AI-powered Telegram bot that generates creative ideas for various categories including topics, blog posts, social media content, captions, and startup concepts.",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "node-telegram-bot-api": "^0.67.0",
+    "openai": "^6.15.0"
+  }
+}
